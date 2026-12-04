@@ -1,0 +1,4 @@
+.env
+.env.*
+hosts.yml
+hosts.yaml
